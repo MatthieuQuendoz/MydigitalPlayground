@@ -10,7 +10,7 @@ SOLO PROJECT
 
 
 Descrizione:
-Allora, quando clicco il tasto dal menu degli esercizi di Scrimba, chiamiamo l'API di Trivia. 
+Quando clicco il tasto dal menu degli esercizi di Scrimba, chiamiamo l'API di Trivia. 
 (https://opentdb.com/api_config.php) Quindi devo capire bene cosa restituisce. 
 Inoltre mi devo ricordare che per la API si usa useEffect perché React non la gestisce direttamente. 
 
@@ -43,6 +43,23 @@ Ovviamente i cinque bottoni, cioè una volta che l'utente clicca un bottone, que
 */
 
 export default function QuizShow() {
+
+     //State
+    const [response, setResponse] = React.useState([])
+    const [selectedAnswers, setSelectedAnswers] = React.useState([])
+    const [time, setTime] = React.useState(0)
+
+
+    React.useEffect(() => {
+        newGame()
+    },[])
+
+    React.useEffect(() => {
+            
+        const id = setInterval(() => setTime(prev => Math.min(prev +1, 60)), 1000)
+        return() => clearInterval(id)
+    
+    },[])
 
     function newGame() {
 
@@ -84,26 +101,16 @@ export default function QuizShow() {
         })
         }
 
-    //State
-    const [response, setResponse] = React.useState([])
-    const [selectedAnswers, setSelectedAnswers] = React.useState([])
-    const [time, setTime] = React.useState(0)
 
-
-    React.useEffect(() => {
-        newGame()
-    },[])
-
-    React.useEffect(() => {
-            
-        const id = setInterval(() => setTime(prev => Math.min(prev +1, 60)), 1000)
-        return() => clearInterval(id)
-    
-    },[])
+     let RightAnswCount = []
 
     //Render i pulsanti della domanda - parte solo quando la fetch restituisce dati
     const renderQuestions = response?.map((res, index) => {
 
+        selectedAnswers[index] === res.correct_answer ? 
+        RightAnswCount.push(res.correct_answer) : RightAnswCount
+
+       
         const question = <p> {res.question} </p>
         const renderButton = res.allAnswers.map(item => {
 
@@ -135,6 +142,7 @@ export default function QuizShow() {
                     {index < response.length-1 && <hr />}
                 </div>
     })
+
     
     function handleClickAnswers(res, index) {
         setSelectedAnswers(prev => {
@@ -160,7 +168,10 @@ export default function QuizShow() {
                 </div>
             </section>
 
-            <button onClick={newGame}> Start a new game</button>
+            <section>
+                <p> Right Answers: {RightAnswCount.length} </p>
+                <button onClick={newGame}> Start a new game</button>
+            </section>
             
 
             <nav className="link">

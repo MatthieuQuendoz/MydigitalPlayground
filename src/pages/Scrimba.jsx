@@ -10,12 +10,22 @@ export default function Scrimba() {
             </header>
 
             <nav>
+                <p> React basic</p>
                 <Link className="link" to="/Tenzies"> Tenzies </Link>
                 <Link className="link" to="/Impiccato"> L'impiccato </Link>
                 <Link className="link" to="/QuizShow"> Quiz Show </Link>
+            </nav>
+            <nav>
+                <p> React Advanced</p>
+                <Link className="link" to="/Components"> Components </Link>
+            </nav>
+
+            <br />
+            <nav>
 
                 <Link className="link" to="/">Back to the Home</Link>
             </nav>
+            
         </main>
     )
 }
