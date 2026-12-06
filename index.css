@@ -11,8 +11,9 @@ main {
     max-width: 500px;
     display: flex;
     flex-direction: column;
-    align-items: center;
+    align-items: start;
 }
+
 
 nav {
     margin-top: 30px;

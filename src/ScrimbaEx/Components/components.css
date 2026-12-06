@@ -1,58 +1,61 @@
-:root { --badge-gray-bg: #F3F4F6; --badge-gray-text: #1F2937;
-
---badge-red-bg: #FEE2E2; --badge-red-text: #991B1B;
-
---badge-yellow-bg: #FEF3C7; --badge-yellow-text: #92400E;
-
---badge-green-bg: #D1FAE5; --badge-green-text: #065F46;
-
---badge-blue-bg: #DBEAFE; --badge-blue-text: #1E40AF;
-
---badge-indigo-bg: #E0E7FF; --badge-indigo-text: #3730A3;
-
---badge-purple-bg: #EDE9FE; --badge-purple-text: #5B21B6;
-
---badge-pink-bg: #FCE7F3; --badge-pink-text: #9D174D;}
+:root {
+    --color-gray-bg: #F3F4F6;
+    --color-gray-text: #1F2937;
+    --color-red-bg: #FEE2E2;
+    --color-red-text: #991B1B;
+    --color-yellow-bg: #FEF3C7;
+    --color-yellow-text: #92400E;
+    --color-green-bg: #D1FAE5;
+    --color-green-text: #065F46;
+    --color-blue-bg: #DBEAFE;
+    --color-blue-text: #1E40AF;
+    --color-indigo-bg: #E0E7FF;
+    --color-indigo-text: #3730A3;
+    --color-purple-bg: #EDE9FE;
+    --color-purple-text: #5B21B6;
+    --color-pink-bg: #FCE7F3;
+    --color-pink-text: #9D174D;
+}
 
 .badge--gray {
-    background-color: var(--badge-gray-bg);
-    --badge-text-color: var(--badge-gray-text);
+    background-color: var(--color-gray-bg);
+    --badge-text-color: var(--color-gray-text);
 }
 
 .badge--red {
-    background-color: var(--badge-red-bg);
-    --badge-text-color: var(--badge-red-text);
+    background-color: var(--color-red-bg);
+    --badge-text-color: var(--color-red-text);
 }
 
 .badge--yellow {
-    background-color: var(--badge-yellow-bg);
-    --badge-text-color: var(--badge-yellow-text);
+    background-color: var(--color-yellow-bg);
+    --badge-text-color: var(--color-yellow-text);
 }
 
 .badge--green {
-    background-color: var(--badge-green-bg);
-    --badge-text-color: var(--badge-green-text);
+    background-color: var(--color-green-bg);
+    --badge-text-color: var(--color-green-text);
 }
 
 .badge--blue,
 .badge--azure-alt {
-    background-color: var(--badge-blue-bg);
-    --badge-text-color: var(--badge-blue-text);
+    background-color: var(--color-blue-bg);
+    --badge-text-color: var(--color-blue-text);
 }
 
 .badge--indigo {
-    background-color: var(--badge-indigo-bg);
-    --badge-text-color: var(--badge-indigo-text);
+    background-color: var(--color-indigo-bg);
+    --badge-text-color: var(--color-indigo-text);
 }
 
 .badge--purple {
-    background-color: var(--badge-purple-bg);
-    --badge-text-color: var(--badge-purple-text);
+    background-color: var(--color-purple-bg);
+    --badge-text-color: var(--color-purple-text);
 }
 
 .badge--pink {
-    background-color: var(--badge-pink-bg);
-    --badge-text-color: var(--badge-pink-text);
+    background-color: var(--color-pink-bg);
+    --badge-text-color: var(--color-pink-text);
 }
 
 .badge {
@@ -72,5 +75,54 @@
 .badge-row {
     display: flex;
     gap: 8px;
+}
+
+/* --- BANNER --- */
+.banner {
+    width: fit-content;
+    border-radius: 6px;
+    display: flex;
+    padding: 8px 16px;
+    align-items: flex-start;
+    gap: 10px;
+    margin: 10px;
 
 }
+
+.banner-text{
+    margin: 0px;
+    margin-top: 5px;
+}
+
+.banner-title {
+    margin: 0px;
+}
+
+.success {
+    background-color: var(--color-green-bg);
+    color: var(--color-green-text);
+}
+
+.warning {
+    background-color: var(--color-yellow-bg);
+    color: var(--color-yellow-text);
+}
+
+.error {
+    background-color: var(--color-red-bg);
+    color: var(--color-red-text);
+}
+
+.info {
+    background-color: var(--color-blue-bg);
+    color: var(--color-blue-text);
+}
+
+.banners-layout{
+    display: flex;
+    gap: 10px;
+}
+
+.banners-group{
+}
+
