@@ -3,8 +3,9 @@
 }
 
 body {
-     background-color: #1C1917;
-     color: gainsboro;
+    background-color: #1C1917;
+    color: gainsboro;
+    font-family: Inter, sans-serif;
  }
 
 main {
@@ -23,7 +24,6 @@ nav > .link {
     margin-top: 20px;
     margin-right: 20px;
     color: cornflowerblue;
-
 }
 
 h1 {

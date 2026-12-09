@@ -1,10 +1,11 @@
 import React from "react"
 import { Link } from "react-router"
-import Confetti from "react-confetti"
-import { clsx } from "clsx"
-import Badge from "./Badge"
+
 import "./components.css"
-import Banners from "./Banners"
+import Badge from "./components/Badge"
+import Banners from "./components/Banners"
+import Card from "./components/Card"
+
 
 
 export default function Components() {
@@ -49,6 +50,15 @@ export default function Components() {
                     <div className="banners-group">{bannersElementsText}</div>
                     <div className="banners-group">{bannersElements}</div>
                 </div>
+            </section>
+
+            <section>
+                <p> Reusable Card</p>
+                <Card> 
+                    Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                </Card>
+                <br/> <br/>
+                <Card />
             </section>
         </main>
     )

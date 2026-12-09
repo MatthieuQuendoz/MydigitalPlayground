@@ -1,9 +1,9 @@
 import React from "react"
 
-import successIcon from "./assets/success.svg"
-import warningIcon from "./assets/warning.svg"
-import errorIcon from "./assets/error.svg"
-import infoIcon from "./assets/info.svg"
+import successIcon from "../assets/success.svg"
+import warningIcon from "../assets/warning.svg"
+import errorIcon from "../assets/error.svg"
+import infoIcon from "../assets/info.svg"
 
 export default function Banners({children, variant}) {
 
